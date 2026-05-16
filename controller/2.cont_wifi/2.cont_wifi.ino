@@ -9,8 +9,8 @@
 const char* ssid = "prieca";
 // const char* password = "DOCENTESUNSAAC2025$";
 const char* password = "pc123456";
-// const char* serverURL = "http://34.172.215.14:8691/temperature/api/store/";
-const char* serverURL = "http://192.168.1.19:8000/temperature/api/store/";
+const char* serverURL = "http://34.172.215.14:8691/temperature/api/store/";
+// const char* serverURL = "http://192.168.1.19:8000/temperature/api/store/";
 const char* token = "mi_token_secreto";
 
 DHT dht(DHTPIN, DHTTYPE);
@@ -28,7 +28,7 @@ void setup() {
 }
 
 void loop() {
-  delay(2000);
+  delay(500);
 
   float h = dht.readHumidity();
   float t = dht.readTemperature();

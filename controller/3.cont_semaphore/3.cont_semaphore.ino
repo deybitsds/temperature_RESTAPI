@@ -1,8 +1,8 @@
 #include <WiFi.h>
 #include <HTTPClient.h>
 
-const char* ssid = "RCU - DOCENTES";
-const char* password = "DOCENTESUNSAAC2025$";
+const char* ssid = "wifi_tt";
+const char* password = "12345678";
 const char* apiURL = "http://34.172.215.14:8691/temperature/api/semaphore/";
 
 #define LED_R 12
